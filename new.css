@@ -1,0 +1,1176 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Quicksand:wght@300..700&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body{
+        font-family: "Quicksand", sans-serif;
+}
+:root{
+    --color:#c163ff;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    font-size: 62.5%;
+    scroll-behavior: smooth;
+}
+.overall{
+    padding-block: 12rem;
+}
+
+/* Nav Bar Section */
+.navbar{
+    display: flex;
+    background-color: var(--color);
+    justify-content: space-between;
+    padding-inline: 6rem;
+    padding-block: 2rem;
+    width: 100%;
+    align-items: center;
+    position: fixed;
+}
+.logo h1{
+    font-size: 3.4rem;
+    color: white;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+.links li a{
+    text-decoration: none;
+    font-size: 1.7rem;
+    color: white;
+}
+.button1 button{
+    font-size: 1.4rem;
+    border: 1px solid black;
+    padding-inline: 1.7rem;
+     padding-block: 0.5rem;
+     border-radius: 10%;
+     border: none;
+     cursor: pointer;
+     transition: 0.5s;
+}
+.button1 button:hover{
+    transform: translateX(20px);
+  
+    transition: 0.5s;
+}
+
+/* Nav Bar Section Closed */
+
+/* Home Section Start */
+.main{
+    display: flex;
+    padding-inline: 6.9rem;
+    padding-block: 9rem;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.mainleft{
+    width: 50%;
+
+
+}
+.mainleft h2{
+    color: var(--color);
+    font-size: 5rem;
+    letter-spacing: 4px;
+}
+.mainleft p{
+    font-size: 1.9rem;
+    letter-spacing: 2px;
+    padding-top: 1rem;
+    line-height: 3rem;
+}
+.mainleft button{
+   font-size: 1.5rem;
+    margin-top: 2rem;
+    padding-inline: 1.9rem;
+     padding-block: 1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.mainleft button:hover{
+    transform: translate(20px);
+    transition: 0.5s;
+}
+
+.mainright img{
+    height: 300px;
+    width: 300px;
+}
+/* Main Section Done */
+
+/* About Section Start */
+.about{
+     display: flex;
+    padding-inline: 6.9rem;
+    padding-block: 9rem;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.aboutleft img{
+    height: 300px;
+    width: 300px;
+}
+.aboutright{
+    width: 50%;
+}
+.aboutright h2{
+    color: var(--color);
+    font-size: 5rem;
+    letter-spacing: 4px;
+}
+.aboutright p{
+    font-size: 1.9rem;
+    letter-spacing: 2px;
+    padding-top: 1rem;
+    line-height: 3rem;
+}
+.aboutright button{
+   font-size: 1.5rem;
+   margin-top: 2rem;
+    padding-inline: 1.9rem;
+     padding-block: 1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.aboutright button:hover{
+    transform: translate(20px);
+}
+
+/* Project Section is start */
+.projectheading h1{
+    text-align: center;
+    font-size: 5rem;
+    color: var(--color);
+}
+.project{
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 3rem;
+    padding-inline: 6rem;
+    padding-block: 3rem;
+}
+.projectcard{
+    background-color: var(--color);
+}
+.projectcard:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.projectcard{
+    width: 250px;
+    transition: 1s;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 5px;
+    
+}
+.projectcard h2{
+    color: white;
+    font-size: 2.8rem;
+}
+.projectcard p{
+    color: white;
+    font-size: 1.4rem;
+}
+.projectcard button{
+    font-size: 1.6rem;
+    padding-top: 2rem;
+    text-align: center;
+    padding-inline: 1.9rem;
+     padding-block: 0.4rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: rgb(0, 0, 0);
+     text-align: center;
+     cursor: pointer;
+}
+/* Project Section End */
+
+/* Skills Section Start */
+
+.skillsG h1{
+     text-align: center;
+    font-size: 5rem;
+    color: var(--color);
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+}
+.skills p{
+   font-size: 2.5rem;
+   background-color: var(--color);
+   margin-top: 2rem;
+   padding: 2rem;
+   width: 200px;
+   text-align: center;
+border-radius: 100px;
+  color: white;
+}
+.skills p:hover{
+  background-color: black;
+  transition: 1s;
+}
+
+  @keyframes anyname {
+            from {
+                transform: translateX(-100%);
+        
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+        
+        .head{
+                animation: anyname 5s ease-in-out;
+                font-size: 1.6rem;
+        }
+  @keyframes anyname2 {
+            from {
+                transform: translateX(100%);
+        
+            }
+            to {
+                transform: translateX(0);
+            }
+        }
+        
+        .head2{
+                animation: anyname2 5s ease-in-out;
+                font-size: 1.6rem;
+        }
+
+/* Skills Section End    */
+
+/* Contact Section Start */
+
+.contactheading h1{
+      text-align: center;
+    font-size: 5rem;
+    color: var(--color);
+}
+.contact{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 3rem;
+    padding-inline: 6rem;
+    padding-block: 3rem;
+}
+.box{
+    background-color: var(--color);
+    padding: 2rem;
+    color: white;
+    text-align: center;
+    padding-block: 4rem;
+    border-radius: 20px;
+    width: 350px;
+    transition: 1s;
+
+}
+.box:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.box h1{
+    font-size: 3rem;
+}
+.box p{
+    font-size: 1.5rem;
+}
+.box a i{
+    text-decoration: none;
+    font-size: 3rem;
+    color: white;
+}
+
+/* Contact Section End */
+
+/* Footer Section Start */
+  footer {
+    background: var(--color);
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    bottom: 0;
+    width: 100%;
+  }
+
+  footer a {
+    color: #fffdf0;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 14px;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+.whatsdiv{
+            position: fixed;
+            bottom: 20px;
+            z-index: 201;
+            right: 20px;
+        }
+
+
+        .whatsdiv img{
+            width:80px;
+            
+            cursor: pointer;
+        }
+
+
+
+  /* Now Its Responsivnes Time */
+
+  @media screen and (max-width:1000px){
+   
+    /* NavBar Section */
+
+    .navbar{
+    display: flex;
+    background-color: var(--color);
+    justify-content: space-between;
+    padding-inline: 6rem;
+    padding-block: 2rem;
+    width: 100%;
+    align-items: center;
+    position: fixed;
+}
+.logo h1{
+    font-size: 3rem;
+    color: white;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 2.6rem;
+}
+.links li a{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+}
+.button1 button{
+    font-size: 1rem;
+    border: 1px solid black;
+    padding-inline: 1.5rem;
+     padding-block: 0.4rem;
+     border-radius: 10%;
+     border: none;
+     cursor: pointer;
+     transition: 0.5s;
+}
+/* Main Section */
+.main{
+    display: flex;
+    padding-inline: 6.9rem;
+    padding-block: 9rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.mainleft{
+    width: 50%;
+
+
+}
+.mainleft h2{
+    color: var(--color);
+    font-size: 4rem;
+    letter-spacing: 3px;
+}
+.mainleft p{
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+    padding-top: 1rem;
+    line-height: 3rem;
+}
+.mainleft button{
+   font-size: 1.3rem;
+    margin-top: 2rem;
+    padding-inline: 1.9rem;
+     padding-block: 1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.mainleft button:hover{
+    transform: translate(20px);
+    transition: 0.5s;
+}
+
+.mainright img{
+    height: 270px;
+    width: 270px;
+}
+.about{
+     display: flex;
+    padding-inline: 6.9rem;
+    padding-block: 9rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.aboutleft img{
+    height: 270px;
+    width: 270px;
+}
+.aboutright{
+    width: 50%;
+}
+.aboutright h2{
+    color: var(--color);
+    font-size: 4rem;
+    letter-spacing: 3px;
+}
+.aboutright p{
+    font-size: 1.7rem;
+    letter-spacing: 2px;
+    padding-top: 1rem;
+    line-height: 3rem;
+}
+.aboutright button{
+   font-size: 1.5rem;
+   margin-top: 2rem;
+    padding-inline: 1.9rem;
+     padding-block: 1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.aboutright button:hover{
+    transform: translate(20px);
+}
+/* Project Section is start */
+.projectheading h1{
+    text-align: center;
+    font-size: 4rem;
+    color: var(--color);
+}
+.project{
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 3rem;
+    padding-inline: 6rem;
+    padding-block: 3rem;
+}
+.projectcard{
+    background-color: var(--color);
+}
+.projectcard:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.projectcard{
+    width: 160px;
+    transition: 1s;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 5px;
+    
+}
+.projectcard h2{
+    color: white;
+    font-size: 2.5rem;
+}
+.projectcard p{
+    color: white;
+    font-size: 1.2rem;
+}
+.projectcard button{
+    font-size: 1.4rem;
+    padding-top: 2rem;
+    text-align: center;
+    padding-inline: 1.7rem;
+     padding-block: 0.2rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: rgb(0, 0, 0);
+     text-align: center;
+     cursor: pointer;
+}
+/* Project Section End */
+
+/* Skills Section Start */
+
+.skillsG h1{
+     text-align: center;
+    font-size: 4rem;
+    color: var(--color);
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 4rem;
+}
+.skills p{
+   font-size: 2.1rem;
+   background-color: var(--color);
+   margin-top: 2rem;
+   padding: 1.6rem;
+   width: 180px;
+   text-align: center;
+border-radius: 100px;
+  color: white;
+}
+.skills p:hover{
+  background-color: black;
+  transition: 1s;
+}
+/* Contact Section Start */
+
+.contactheading h1{
+      text-align: center;
+    font-size: 4rem;
+    color: var(--color);
+}
+.contact{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-inline: 5rem;
+    padding-block: 2rem;
+}
+.box{
+    background-color: var(--color);
+    padding: 2rem;
+    color: white;
+    text-align: center;
+    padding-block: 4rem;
+    border-radius: 20px;
+    width: 200px;
+    transition: 1s;
+
+}
+.box:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.box h1{
+    font-size: 2rem;
+}
+.box p{
+    font-size: 1.3rem;
+}
+.box a i{
+    text-decoration: none;
+    font-size: 2rem;
+    color: white;
+}
+
+/* Contact Section End */
+
+/* Footer Section Start */
+  footer {
+    background: var(--color);
+    color: white;
+    text-align: center;
+    padding: 12px 8px;
+    bottom: 0;
+    width: 100%;
+  }
+
+  footer a {
+    color: #fffdf0;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 12px;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  }
+
+  /* Now Its for 800px */
+
+   @media screen and (max-width:680px){
+   
+    /* NavBar Section */
+
+    .navbar{
+    display: flex;
+    background-color: var(--color);
+    justify-content: space-between;
+    padding-inline: 6rem;
+    padding-block: 2rem;
+    width: 100%;
+    align-items: center;
+    position: fixed;
+}
+.logo h1{
+    font-size: 2.5rem;
+    color: white;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 2.3rem;
+}
+.links li a{
+    text-decoration: none;
+    font-size: 1.3rem;
+    color: white;
+}
+.button1 button{
+    font-size: 1rem;
+    border: 1px solid black;
+    padding-inline: 1.4rem;
+     padding-block: 0.4rem;
+     border-radius: 10%;
+     border: none;
+     cursor: pointer;
+     transition: 0.5s;
+}
+/* Main Section */
+.main{
+    display: flex;
+    padding-inline: 6.5rem;
+    padding-block: 8rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.mainleft{
+    width: 100%;
+
+
+}
+.mainleft h2{
+    color: var(--color);
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+.mainleft p{
+    font-size: 1.5rem;
+    letter-spacing: 1.6px;
+    padding-top: 1rem;
+    line-height: 2.6rem;
+}
+.mainleft button{
+   font-size: 1.2rem;
+    margin-top: 2rem;
+    padding-inline: 1.7rem;
+     padding-block: 0.8rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.mainleft button:hover{
+    transform: translate(20px);
+    transition: 0.5s;
+}
+
+.mainright img{
+    height: 220px;
+    width: 220px;
+}
+.about{
+     display: flex;
+    padding-inline: 6.9rem;
+    padding-block: 9rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.aboutleft img{
+    height: 220px;
+    width: 220px;
+}
+.aboutright{
+    width: 100%;
+}
+.aboutright h2{
+    color: var(--color);
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+.aboutright p{
+    font-size: 1.5rem;
+    letter-spacing: 1.6px;
+    padding-top: 1rem;
+    line-height: 2.6rem;
+}
+.aboutright button{
+   font-size: 1.5rem;
+   margin-top: 2rem;
+    padding-inline: 1.9rem;
+     padding-block: 1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.aboutright button:hover{
+    transform: translate(20px);
+}
+/* Project Section is start */
+.projectheading h1{
+    text-align: center;
+    font-size: 3rem;
+    color: var(--color);
+}
+.project{
+     display: flex;
+     flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap:2rem;
+    align-items: center;
+    padding-inline: 6rem;
+    padding-block: 3rem;
+}
+.projectcard{
+    background-color: var(--color);
+}
+.projectcard:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.projectcard{
+    width: 280px;
+    transition: 1s;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 5px;
+    
+}
+.projectcard h2{
+    color: white;
+    font-size: 2rem;
+}
+.projectcard p{
+    color: white;
+    font-size: 1rem;
+}
+.projectcard button{
+    font-size: 1.2rem;
+    padding-top: 2rem;
+    text-align: center;
+    padding-inline: 1.5rem;
+     padding-block: 0.1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: rgb(0, 0, 0);
+     text-align: center;
+     cursor: pointer;
+}
+/* Project Section End */
+
+/* Skills Section Start */
+
+.skillsG h1{
+     text-align: center;
+    font-size: 3rem;
+    color: var(--color);
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+.skills p{
+   font-size: 1.9rem;
+   background-color: var(--color);
+   margin-top: 2rem;
+   padding: 1.4rem;
+   width: 140px;
+   text-align: center;
+border-radius: 100px;
+  color: white;
+}
+.skills p:hover{
+  background-color: black;
+  transition: 1s;
+}
+/* Contact Section Start */
+
+.contactheading h1{
+      text-align: center;
+    font-size: 3rem;
+    color: var(--color);
+}
+.contact{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.6rem;
+    padding-inline: 5rem;
+    padding-block: 2rem;
+}
+.box{
+    background-color: var(--color);
+    padding: 1.6rem;
+    color: white;
+    text-align: center;
+    padding-block: 3rem;
+    border-radius: 20px;
+    width: 130px;
+    transition: 1s;
+
+}
+.box:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.box h1{
+    font-size: 1.5rem;
+}
+.box p{
+    font-size: 1.1rem;
+}
+.box a i{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+}
+
+/* Contact Section End */
+
+/* Footer Section Start */
+  footer {
+    background: var(--color);
+    color: white;
+    text-align: center;
+    padding: 10px 6px;
+    bottom: 0;
+    width: 100%;
+  }
+
+  footer a {
+    color: #fffdf0;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 10px;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  }
+  
+  /* Now Its for 390px */
+
+   @media screen and (max-width:390px){
+   
+    /* NavBar Section */
+
+    .navbar{
+    display: flex;
+    background-color: var(--color);
+    justify-content: space-between;
+    padding-inline: 2rem;
+    padding-block: 2rem;
+    width: 100%;
+    align-items: center;
+    position: fixed;
+}
+.logo h1{
+    font-size: 1.9rem;
+    color: white;
+}
+.links{
+    display: flex;
+    list-style: none;
+    gap: 1rem;
+}
+.links li a{
+    text-decoration: none;
+    font-size: 0.9rem;
+    color: white;
+}
+.button1 button{
+    font-size: 0.5rem;
+    border: 1px solid black;
+    padding-inline: 1.3rem;
+     padding-block: 0.3rem;
+     border-radius: 10%;
+     border: none;
+     cursor: pointer;
+     transition: 0.5s;
+}
+/* Main Section */
+.main{
+    display: flex;
+    padding-inline: 6.5rem;
+    padding-block: 8rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.mainleft{
+    width: 100%;
+
+
+}
+.mainleft h2{
+    color: var(--color);
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+.mainleft p{
+    font-size: 1.5rem;
+    letter-spacing: 1.6px;
+    padding-top: 1rem;
+    line-height: 2.6rem;
+}
+.mainleft button{
+   font-size: 1.2rem;
+    margin-top: 2rem;
+    padding-inline: 1.7rem;
+     padding-block: 0.8rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.mainleft button:hover{
+    transform: translate(20px);
+    transition: 0.5s;
+}
+
+.mainright img{
+    height: 220px;
+    width: 220px;
+}
+.about{
+     display: flex;
+    padding-inline: 6.9rem;
+    padding-block: 9rem;
+    justify-content: space-between;
+    align-items: center;
+}
+.aboutleft img{
+    height: 220px;
+    width: 220px;
+}
+.aboutright{
+    width: 100%;
+}
+.aboutright h2{
+    color: var(--color);
+    font-size: 3rem;
+    letter-spacing: 2px;
+}
+.aboutright p{
+    font-size: 1.5rem;
+    letter-spacing: 1.6px;
+    padding-top: 1rem;
+    line-height: 2.6rem;
+}
+.aboutright button{
+   font-size: 1.5rem;
+   margin-top: 2rem;
+    padding-inline: 1.9rem;
+     padding-block: 1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: white;
+     text-align: center;
+     cursor: pointer;
+     background-color: var(--color );
+     transition: 0.5s;
+}
+.aboutright button:hover{
+    transform: translate(20px);
+}
+/* Project Section is start */
+.projectheading h1{
+    text-align: center;
+    font-size: 3rem;
+    color: var(--color);
+}
+.project{
+     display: flex;
+     flex-direction: column;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap:2rem;
+    align-items: center;
+    padding-inline: 6rem;
+    padding-block: 3rem;
+}
+.projectcard{
+    background-color: var(--color);
+}
+.projectcard:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.projectcard{
+    width: 280px;
+    transition: 1s;
+    text-align: center;
+    padding: 2rem;
+    border-radius: 5px;
+    
+}
+.projectcard h2{
+    color: white;
+    font-size: 2rem;
+}
+.projectcard p{
+    color: white;
+    font-size: 1rem;
+}
+.projectcard button{
+    font-size: 1.2rem;
+    padding-top: 2rem;
+    text-align: center;
+    padding-inline: 1.5rem;
+     padding-block: 0.1rem;
+     border-radius: 10%;
+     padding-top: 1rem;
+     border: none;
+     color: rgb(0, 0, 0);
+     text-align: center;
+     cursor: pointer;
+}
+/* Project Section End */
+
+/* Skills Section Start */
+
+.skillsG h1{
+     text-align: center;
+    font-size: 3rem;
+    color: var(--color);
+}
+.skills{
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+}
+.skills p{
+   font-size: 1.3rem;
+   background-color: var(--color);
+   margin-top: 2rem;
+   padding: 1rem;
+   width: 120px;
+   text-align: center;
+border-radius: 100px;
+  color: white;
+}
+.skills p:hover{
+  background-color: black;
+  transition: 1s;
+}
+/* Contact Section Start */
+
+.contactheading h1{
+      text-align: center;
+    font-size: 3rem;
+    color: var(--color);
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1.6rem;
+    padding-inline: 5rem;
+    padding-block: 2rem;
+}
+.box{
+    background-color: var(--color);
+    padding: 1.6rem;
+    color: white;
+    text-align: center;
+    padding-block: 3rem;
+    border-radius: 20px;
+    width: 230px;
+    transition: 1s;
+
+}
+.box:hover{
+    transform: scale(1.1);
+    transition: 1s;
+}
+.box h1{
+    font-size: 1.5rem;
+}
+.box p{
+    font-size: 1.1rem;
+}
+.box a i{
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: white;
+}
+
+/* Contact Section End */
+
+/* Footer Section Start */
+  footer {
+    background: var(--color);
+    color: white;
+    text-align: center;
+    padding: 10px 6px;
+    bottom: 0;
+    width: 100%;
+  }
+
+  footer a {
+    color: #fffdf0;
+    text-decoration: none;
+    margin: 0 8px;
+    font-size: 10px;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  }
